@@ -22,7 +22,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
-import com.us.vizbl.ar.sdk.api.VizblARController
+import com.vizbl.ar.sdk.api.VizblARController
 import com.us.vizbl.ar.sdk.demo.core.LocalConfig
 import com.us.vizbl.ar.sdk.demo.core.NavigationDataHolder
 import com.us.vizbl.ar.sdk.demo.ui.theme.AppTheme

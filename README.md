@@ -27,7 +27,7 @@ git clone https://github.com/VIZBL/vizbl-android-demo.git
 
 4. Run the app on a physical device with ARCore support (the emulator does not run AR)
 
-The SDK comes from Maven Central as `com.vizbl:ar-sdk:0.2`; no tokens or extra repositories are needed. Requires Android Studio with JDK 17 and a device on Android 8.1 (API 27) or newer.
+The SDK comes from Maven Central as `com.vizbl:ar-sdk:2.0.0`; no tokens or extra repositories are needed. Requires Android Studio with JDK 21 and a device on Android 8.1 (API 27) or newer.
 
 ## Notes
 

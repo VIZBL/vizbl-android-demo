@@ -9,8 +9,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.us.vizbl.ar.sdk.api.config.`object`.ObjectConfig
-import com.us.vizbl.ar.sdk.api.config.view.ViewConfig
+import com.vizbl.ar.sdk.api.config.`object`.ObjectConfig
+import com.vizbl.ar.sdk.api.config.view.ViewConfig
 import com.us.vizbl.ar.sdk.demo.ui.theme.AppTheme
 import kotlin.collections.listOf
 

@@ -18,8 +18,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.us.vizbl.ar.sdk.api.ARPlacedObject
-import com.us.vizbl.ar.sdk.api.InstanceId
+import com.vizbl.ar.sdk.api.ARPlacedObject
+import com.vizbl.ar.sdk.api.InstanceId
 import com.us.vizbl.ar.sdk.demo.R
 import com.us.vizbl.ar.sdk.demo.ui.component.PlacedModel
 import com.us.vizbl.ar.sdk.demo.ui.component.VizblCategory

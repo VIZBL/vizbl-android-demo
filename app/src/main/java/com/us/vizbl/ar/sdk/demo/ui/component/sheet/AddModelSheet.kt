@@ -15,8 +15,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.us.vizbl.ar.sdk.api.ARPlacedObject
-import com.us.vizbl.ar.sdk.api.InstanceId
+import com.vizbl.ar.sdk.api.ARPlacedObject
+import com.vizbl.ar.sdk.api.InstanceId
 import com.us.vizbl.ar.sdk.demo.R
 import com.us.vizbl.ar.sdk.demo.ui.theme.AppTheme
 
