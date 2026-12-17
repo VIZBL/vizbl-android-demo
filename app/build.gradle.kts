@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.us.vizbl.ar.sdk.demo"
+    namespace = "com.vizbl.ar.sdk.demo"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.us.vizbl.ar.sdk.demo"
+        applicationId = "com.vizbl.ar.sdk.demo"
         minSdk = 27
         targetSdk = 36
         versionCode = 1
